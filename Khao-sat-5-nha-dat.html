@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khảo sát 5 nhà đất cho thuê</title>
+<meta name="claude:search" content="Trang khảo sát 5 địa chỉ nhà đất cho thuê tại TP.HCM. Mỗi địa chỉ có diện tích đất, diện tích sàn, phương thức cho thuê, và phần xem đường phố, vệ tinh trên Google Maps.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1c24);--ink:light-dark(#13242e,#eaf3f6);--sea:light-dark(#bfe3ee,#16394a);--soft:light-dark(#eef6f8,#142a35);--hot:light-dark(#b80f69,#ff7dba);--line:light-dark(#c9d8de,#2c4654)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding:0 20px}a{color:inherit}h1,h2{line-height:1.12;font-weight:800;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+header{background:var(--sea);padding:36px 0 28px}h1{font-size:clamp(30px,5vw,46px)}header p{max-width:62ch;margin:12px 0 20px}
+nav a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:11px 0;min-height:44px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--hot)}nav span{font-weight:400;font-size:14px;white-space:nowrap}
+section{padding:40px 0;border-bottom:1px solid var(--line);scroll-margin-top:8px}h2{font-size:clamp(23px,3.4vw,32px)}
+.sub{margin:6px 0 16px}dl{display:flex;flex-wrap:wrap;gap:12px 36px;margin:0 0 20px}dt{font-size:14px}dd{margin:0;font-weight:800;font-size:22px;line-height:1.3}dd.t{font-size:17px;max-width:44ch}
+.v{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0}figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-weight:600;padding:8px 0}figcaption a{font-weight:400;font-size:14px}
+iframe{display:block;width:100%;height:420px;border:0;background:var(--soft)}
+.go{display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:150px;padding:20px;background:var(--sea);text-decoration:none}.go b{font-size:21px;line-height:1.2}.go:hover{background:var(--hot);color:var(--bg)}
+.n{background:var(--soft);padding:12px 16px;margin:16px 0 0;max-width:85ch}.n b{color:var(--hot)}footer{padding:28px 0 48px;font-size:14px}
+@media(max-width:760px){.v{grid-template-columns:minmax(0,1fr)}iframe{height:340px}}
+</style></head><body>
+<header><div class="in"><h1>Khảo sát 5 nhà đất cho thuê</h1><p>Mỗi nhà có ảnh đường phố xoay được 360° và ảnh vệ tinh phóng to được, tải trực tiếp từ Google Maps.</p><nav id="nav"></nav></div></header>
+<main class="in" id="main"></main>
+<footer class="in">Tổng 5 địa chỉ: 1.441,8 m² đất, 1.218,3 m² sàn. Thời hạn cho thuê tối đa 10 năm. Hình ảnh và bản đồ thuộc Google; ngày chụp có thể cũ hơn hiện trạng.</footer>
+<script>{
+const LIVE=true;
+const D=[
+{s:'26.12.10 (STT 7)',a:'171 Phan Đăng Lưu',k:'Phường Cầu Kiệu, TP.HCM (Phú Nhuận cũ)',d:'330,0',f:'190,0',m:'Chào giá cạnh tranh',p:[10.8003603,106.6818293],v:['dhgjGdcwXk8l6OnrfVT8Uw',10.8007481,106.6819326,189.86,2],c:'Google chụp 6/2024',ok:1,n:'Google định vị đúng số nhà, nhưng điểm chụp gần nhất cách khoảng 45 m. Bấm mũi tên trong ảnh để tiến tới sát mặt tiền.'},
+{s:'26.12.10 (STT 9)',a:'26 Nguyễn Thái Học',k:'P. Cầu Ông Lãnh (nay là P. Bến Thành), TP.HCM (Quận 1 cũ)',d:'72,9',f:'205,3',m:'Chào giá cạnh tranh',p:[10.76475,106.6976],v:[0,10.7646,106.6974,65,5],c:'Vị trí ước lượng',n:'Google không có điểm ghim đúng số 26 mặt tiền; kết quả gần giống nhất là “53 Nguyễn Khắc Nhu/26 Nguyễn Thái Học”, có vẻ là địa chỉ khác. Vị trí ở đây suy ra từ các số nhà lân cận (40–42 cùng dãy, 17D đối diện), cần xác nhận tại chỗ.'},
+{s:'26.12.10 (STT 2)',a:'221A/6 Trần Huy Liệu',k:'Phường Phú Nhuận, TP.HCM (Phú Nhuận cũ)',d:'141,1',f:'108,2',m:'Chào giá cạnh tranh',p:[10.7983896,106.6772737],v:['gjZqOsmx3fMHopsdBiFDHg',10.7985627,106.6773206,194.26,5],c:'Google chụp 3/2026',n:'Google chỉ tìm được số 221A, không có riêng số 221A/6. Ảnh cho thấy cổng vào phía trong hẻm 221; căn số 6 có thể nằm sâu hơn, nơi xe Google không vào.'},
+{s:'26.12.10 (STT 3)',a:'221C Trần Huy Liệu',k:'Phường Phú Nhuận, TP.HCM (Phú Nhuận cũ)',d:'237,8',f:'267,8',m:'Chào giá cạnh tranh',p:[10.7984956,106.6773375],v:['IJG3pIzCYkt8EPLD40Z0Bg',10.7985012,106.6773869,235,5],c:'Google chụp 3/2026',ok:1,n:'Thấy rõ biển số 221C trên hàng rào. Nhà nằm trong hẻm 221, cổng sắt xanh, tường rào bong tróc sơn và ố mốc.'},
+{s:'Tờ trình 2126-TTr/ĐU',a:'2E Nguyễn Thành Ý',k:'Số cũ 95 Nguyễn Thành Ý, Tân Định, UBND phường',d:'660,0',f:'447,0',m:'Chưa ghi phương án riêng (QĐ 3795/QĐ-UBND 31/12/2025)',p:[10.7897737,106.6976434],v:['FIFP9PMbMnf5Xz0j6xa8SA',10.789637,106.6977412,324.94,10],c:'Google chụp 3/2026',ok:1,n:'Trên Google, địa chỉ này đang ghi là Đội Quản lý trật tự đô thị Quận 1. Ảnh cho thấy tường rào kín và khối nhà nhiều tầng phía sau.'}];
+const pano=v=>v[0]?`https://www.google.com/maps/embed?pb=!4v1766700000000!6m8!1m7!1s${v[0]}!2m2!1d${v[1]}!2d${v[2]}!3f${v[3]}!4f${v[4]}!5f0.7820865974627469`:`https://www.google.com/maps?layer=c&cbll=${v[1]},${v[2]}&cbp=12,${v[3]},0,0,${-v[4]}&hl=vi&output=svembed`;
+const L=x=>({sv:`https://www.google.com/maps/@?api=1&map_action=pano&${x.v[0]?'pano='+x.v[0]+'&':''}viewpoint=${x.v[1]},${x.v[2]}&heading=${x.v[3]}&pitch=${x.v[4]}`,sat:`https://www.google.com/maps/place/${x.p}/@${x.p},150m/data=!3m1!1e3?hl=vi`,dir:`https://www.google.com/maps/dir/?api=1&destination=${x.p}`});
+const A=(u,t)=>`<a href="${u.replaceAll('&','&amp;')}" target="_blank" rel="noopener">${t}</a>`;
+document.getElementById('nav').innerHTML=D.map((x,i)=>`<a href="#nha-${i+1}">${x.a}<span>${x.d} m² đất</span></a>`).join('');
+document.getElementById('main').innerHTML=D.map((x,i)=>{const l=L(x),fig=(t,c,src,u)=>LIVE?`<figure><figcaption>${t}${A(u,'Mở trên Google Maps')}</figcaption><iframe title="${t}: ${x.a}" src="${src.replaceAll('&','&amp;')}" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></figure>`:`<a class="go" target="_blank" rel="noopener" href="${u.replaceAll('&','&amp;')}"><b>${t}</b><span>${c}. Mở trên Google Maps ↗</span></a>`;
+return `<section id="nha-${i+1}"><h2>${x.a}</h2><p class="sub">${x.k}<br>Nguồn: ${x.s}. ${A(l.dir,'Chỉ đường tới đây')}</p><dl><div><dt>Diện tích đất</dt><dd>${x.d} m²</dd></div><div><dt>Diện tích sàn</dt><dd>${x.f} m²</dd></div><div><dt>Phương thức cho thuê</dt><dd class="t">${x.m}</dd></div></dl><div class="v">${fig('Xem đường phố',x.c,pano(x.v),l.sv)}${fig('Xem từ vệ tinh',x.ok?'Ghim theo Google':'Ghim gần đúng',`https://www.google.com/maps?q=${x.p}&t=k&z=19&hl=vi&output=embed`,l.sat)}</div><p class="n"><b>${x.ok?'Đã định vị được.':'Cần xác nhận vị trí.'}</b> ${x.c}. ${x.n}</p></section>`}).join('');
+}</script></body></html>

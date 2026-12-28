@@ -207,19 +207,14 @@ img {
 }
 
 .site-brand img {
-  height: 54px;
-  width: 54px;
+  height: 58px;
+  width: auto;
   flex-shrink: 0;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 1.5px solid var(--gold);
-  box-shadow: 0 3px 10px rgba(93, 2, 1, 0.15);
   transition: var(--transition);
 }
 
 .site-brand:hover img {
   transform: scale(1.05);
-  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
 }
 
 .brand-text {
@@ -259,11 +254,8 @@ img {
 .footer-brand .footer-brand-img {
   display: block;
   height: auto;
-  width: 220px;
+  width: 300px;
   max-width: 100%;
-  border-radius: 14px;
-  border: 1.5px solid var(--gold);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
   margin-bottom: 1.25rem;
 }
 
@@ -3030,8 +3022,7 @@ nav {
     height: 75px;
   }
   .site-brand img {
-    height: 48px;
-    width: 48px;
+    height: 50px;
   }
   .mobile-toggle {
     display: block;

@@ -3394,3 +3394,21 @@ nav {
     gap: 1.5rem;
   }
 }
+
+/* Hotline: mỗi số là một liên kết gọi riêng */
+.tel-link {
+  color: inherit;
+  white-space: nowrap;
+}
+.tel-link:hover {
+  text-decoration: underline;
+}
+.tel-sep {
+  margin: 0 0.25rem;
+}
+.tel-line {
+  display: block;
+}
+.tel-line + .tel-line {
+  margin-top: 0.4rem;
+}

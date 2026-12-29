@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hướng dẫn đào tạo Microsoft 365 Copilot | Lạc Hồng Digital</title>
+  <meta name="description"
+    content="Hướng dẫn đào tạo Microsoft 365 Copilot: cách viết prompt, lộ trình 4 tuần và prompt mẫu cho ngành xây dựng, quản lý dự án.">
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon-lachong.png?v=2">
+  <link rel="shortcut icon" type="image/jpeg" href="assets/images/Image_20261001_124518_618.jpeg">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon-lachong.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=20261228_04">
+  <link rel="stylesheet" href="css/admin-editor.css?v=20261116_01">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-bar-badge"><i class="fas fa-landmark"></i> Cổng thông tin chính thức</span>
+        <span class="top-bar-item">
+          <i class="fas fa-university"></i>
+          <strong>VIỆN NGHIÊN CỨU CHIẾN LƯỢC VÀ PHÁT TRIỂN LẠC HỒNG</strong>
+        </span>
+        <span class="top-bar-item hidden-mobile">
+          <i class="fas fa-map-marker-alt"></i>
+          566 Quốc Lộ 13, khu phố 19, P. Hiệp Bình, TP.HCM
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <span class="top-bar-item"><i class="fas fa-phone-alt"></i> <strong><a href="tel:0909860118" class="tel-link">0909.860.118 - Mr. William</a> <span class="tel-sep">|</span> <a href="tel:0967326847" class="tel-link">0967.326.847 - Ms. Hồng</a></strong></span>
+        <a href="mailto:contact@lachongdigital.vn" class="top-bar-item hidden-mobile"><i class="fas fa-envelope"></i>
+          contact@lachongdigital.vn</a>
+        <div class="lang-switch"><a href="#" class="active">VI</a><span>|</span><a href="#">EN</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-brand" title="Lạc Hồng Digital">
+        <img src="assets/images/logo-lachong-emblem.png" alt="Lạc Hồng Digital Logo" width="233" height="291">
+        <div class="brand-text">
+          <span class="brand-company" style="display:inline-flex; flex-direction:column; align-items:flex-start;"><span class="brand-name">LẠC HỒNG</span><span class="brand-digital" style="align-self:flex-end;">DIGITAL</span></span>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+          <li class="nav-item"><a href="gioi-thieu.html" class="nav-link">Giới thiệu</a></li>
+          <li class="nav-item"><a href="linh-vuc.html" class="nav-link">Lĩnh vực hoạt động</a></li>
+          <li class="nav-item"><a href="du-an.html" class="nav-link">Dự án tiêu biểu</a></li>
+          <li class="nav-item"><a href="tin-tuc.html" class="nav-link">Tin tức</a></li>
+          <li class="nav-item"><a href="index.html#don-vi-thanh-vien" class="nav-link">Đơn vị thành viên</a></li>
+          <li class="nav-item"><a href="lien-he.html" class="nav-link">Liên hệ</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-search" id="searchBtn"><i class="fas fa-search"></i></button>
+        <a href="lien-he.html" class="btn-primary-gradient desktop-only"><i class="fas fa-paper-plane"></i> Tư Vấn Dự
+          Án</a>
+        <button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <style>
+    .m3 h2{font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.2;color:var(--primary-dark);margin-bottom:.75rem}
+    .m3 h3{font-size:1.1rem;line-height:1.35;color:var(--primary-dark);margin:.35rem 0 .5rem}
+    .m3 section{padding:4rem 0;scroll-margin-top:76px}
+    .m3 .m3-alt{background:#fff}
+    .m3-lead{max-width:68ch;color:#4b5563;line-height:1.75;margin-bottom:1.75rem}
+    .m3-jump{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem;justify-content:center}
+    .m3-jump a,.m3-tabs button{min-height:44px;padding:.55rem 1.1rem;border-radius:6px;border:1px solid var(--gold);font:700 .88rem Montserrat,sans-serif;display:inline-flex;align-items:center;cursor:pointer}
+    .m3-jump a{color:#fff} .m3-jump a:hover{background:rgba(212,175,55,.2)}
+    .m3-gces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:12px;overflow:hidden;background:var(--red-gradient);color:#fff}
+    .m3-gces div{padding:1.75rem 1.5rem;border-left:1px solid rgba(212,175,55,.35)} .m3-gces div:first-child{border-left:0}
+    .m3-gces b{font:900 2.6rem/1 Montserrat,sans-serif;color:var(--gold-light);display:block}
+    .m3-gces strong{display:block;margin:.5rem 0 .75rem} .m3-gces p{line-height:1.6;color:#f5e9e9}
+    .m3-weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem}
+    .m3-week{border-top:3px solid var(--gold);padding-top:1rem} .m3-week ul{list-style:none;padding:0;margin:0}
+    .m3-week label{display:flex;gap:.65rem;padding:.55rem 0;line-height:1.55;cursor:pointer;color:#374151}
+    .m3-week input{width:20px;height:20px;flex:none;margin-top:.15rem;accent-color:var(--primary)}
+    .m3-week input:checked+span{color:#6b7280;text-decoration:line-through}
+    .m3-meta{font-size:.85rem;color:#5b6472;margin:0} .m3-meta strong{color:var(--primary);margin-right:.5rem}
+    .m3-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+    .m3-tabs button{background:#fff;color:var(--primary-dark);border-color:#d8c9c9} .m3-tabs button[aria-pressed=true]{background:var(--primary);color:#fff;border-color:var(--primary)}
+    .m3-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:1.25rem}
+    .m3-card{background:#fff;border:1px solid var(--border-color);border-radius:12px;padding:1.4rem;display:flex;flex-direction:column} .m3-card[hidden]{display:none}
+    .m3-when{font-size:.9rem;color:#5b6472;margin-bottom:.8rem}
+    .m3-prompt{background:var(--primary-subtle);border-radius:8px;padding:1rem;line-height:1.65;font-size:.95rem;color:#2b2b2b;flex:1;margin-bottom:1rem;user-select:text}
+    .m3-copy{min-height:44px;border:1px solid var(--primary);border-radius:6px;background:#fff;color:var(--primary);font:700 .88rem Montserrat,sans-serif;cursor:pointer} .m3-copy:hover{background:var(--primary);color:#fff}
+    .m3 :focus-visible{outline:3px solid var(--gold-dark);outline-offset:2px}
+    .m3-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem}
+    .m3-list{padding-left:1.2rem;line-height:1.75;color:#374151} .m3-list li{margin-bottom:.6rem} .m3-list a{color:var(--primary);text-decoration:underline}
+    .m3-cta{background:var(--red-gradient);color:#fff;border-radius:12px;padding:2.5rem 1.5rem;text-align:center} .m3-cta h2{color:#fff} .m3-cta p{margin-bottom:1.25rem} .m3-cta a{margin:.35rem}
+    .m3-src{font-size:.88rem;color:#5b6472;margin-top:1.5rem;line-height:1.6}
+    @media(max-width:992px){.m3-gces,.m3-weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.m3-gces,.m3-weeks,.m3-two{grid-template-columns:minmax(0,1fr)}.m3-gces div{border-left:0;border-top:1px solid rgba(212,175,55,.35)}.m3 section{padding:2.75rem 0}}
+  </style>
+
+  <!-- Page Banner -->
+  <div class="page-banner">
+    <div class="container page-banner-content">
+      <h1 class="page-banner-title">Hướng dẫn đào tạo Microsoft 365 Copilot</h1>
+      <div class="page-breadcrumb">
+        <a href="index.html"><i class="fas fa-home"></i> Trang chủ</a>
+        <i class="fas fa-angle-right"></i>
+        <span>Đào tạo Microsoft 365</span>
+      </div>
+      <div class="m3-jump"><a href="#cach-viet">Cách viết prompt</a><a href="#lo-trinh">Lộ trình 4 tuần</a><a href="#prompt-mau">Prompt mẫu</a><a href="#an-toan">Dùng an toàn</a></div>
+    </div>
+  </div>
+
+  <main class="m3">
+    <section id="cach-viet" class="m3-alt"><div class="container">
+      <h2>Một prompt tốt có đủ bốn phần</h2>
+      <p class="m3-lead">Microsoft gọi tắt là GCES. Đọc liền bốn ô dưới đây, bạn có một yêu cầu hoàn chỉnh để giao cho Copilot. Nếu kết quả chưa đúng ý, hãy yêu cầu chỉnh tiếp thay vì viết lại từ đầu.</p>
+      <div class="m3-gces"><div><b>G</b><strong>Goal: Mục tiêu</strong><p>Lập biên bản họp giao ban</p></div><div><b>C</b><strong>Context: Bối cảnh</strong><p>để gửi ban chỉ huy và nhà thầu trong chiều nay,</p></div><div><b>E</b><strong>Expectations: Kỳ vọng</strong><p>dạng bảng gồm việc, người phụ trách, hạn, tối đa một trang,</p></div><div><b>S</b><strong>Source: Nguồn</strong><p>dựa trên lời thoại cuộc họp Teams sáng nay.</p></div></div>
+    </div></section>
+
+    <section id="lo-trinh"><div class="container">
+      <h2>Lộ trình 4 tuần, học trên việc thật</h2>
+      <p class="m3-lead">Lộ trình gợi ý cho một phòng ban, mỗi tuần ba bài thực hành. Đánh dấu việc đã làm, trình duyệt trên máy này sẽ ghi nhớ giúp bạn.</p>
+      <div class="m3-weeks">
+        <article class="m3-week">
+          <p class="m3-meta"><strong>Tuần 1</strong> Copilot Chat</p>
+          <h3>Làm quen và viết yêu cầu</h3>
+          <ul><li><label><input type="checkbox" id="m3-0-0"> <span>Mở Copilot Chat và hỏi thử 3 câu về công việc của chính mình</span></label></li><li><label><input type="checkbox" id="m3-0-1"> <span>Viết lại một câu hỏi theo đủ 4 phần GCES, so sánh hai kết quả</span></label></li><li><label><input type="checkbox" id="m3-0-2"> <span>Mở nguồn dẫn và kiểm tra lại ít nhất một câu trả lời</span></label></li></ul>
+        </article>
+        <article class="m3-week">
+          <p class="m3-meta"><strong>Tuần 2</strong> Teams, Outlook</p>
+          <h3>Họp và email</h3>
+          <ul><li><label><input type="checkbox" id="m3-1-0"> <span>Lập biên bản một cuộc họp thật bằng Copilot</span></label></li><li><label><input type="checkbox" id="m3-1-1"> <span>Tóm tắt một chuỗi email dài thành danh sách việc</span></label></li><li><label><input type="checkbox" id="m3-1-2"> <span>Soạn và tự chỉnh một email gửi đối tác</span></label></li></ul>
+        </article>
+        <article class="m3-week">
+          <p class="m3-meta"><strong>Tuần 3</strong> Word, Excel, PowerPoint</p>
+          <h3>Tài liệu và số liệu</h3>
+          <ul><li><label><input type="checkbox" id="m3-2-0"> <span>Soạn bản nháp một tài liệu từ ghi chú có sẵn</span></label></li><li><label><input type="checkbox" id="m3-2-1"> <span>Phân tích một bảng số liệu và tự kiểm tra lại phép tính</span></label></li><li><label><input type="checkbox" id="m3-2-2"> <span>Chuyển một báo cáo Word thành slide</span></label></li></ul>
+        </article>
+        <article class="m3-week">
+          <p class="m3-meta"><strong>Tuần 4</strong> Planner, Researcher, Analyst</p>
+          <h3>Áp dụng vào quy trình</h3>
+          <ul><li><label><input type="checkbox" id="m3-3-0"> <span>Chọn một việc lặp lại hằng tuần để làm cùng Copilot</span></label></li><li><label><input type="checkbox" id="m3-3-1"> <span>Lưu 3 prompt tốt nhất vào thư viện chung của phòng</span></label></li><li><label><input type="checkbox" id="m3-3-2"> <span>Trình bày kết quả và thời gian tiết kiệm được với cả nhóm</span></label></li></ul>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="prompt-mau" class="m3-alt" style="background:#f3eeee"><div class="container">
+      <h2>16 prompt mẫu cho đơn vị xây dựng và quản lý dự án</h2>
+      <p class="m3-lead">Chọn vai trò của bạn, sao chép prompt rồi thay phần trong ngoặc vuông. Dấu / dùng để chọn tệp cần tham chiếu.</p>
+      <div class="m3-tabs" role="group" aria-label="Lọc theo vai trò"><button type="button" aria-pressed="true" data-r="">Tất cả</button><button type="button" aria-pressed="false" data-r="Ban điều hành">Ban điều hành</button><button type="button" aria-pressed="false" data-r="PMO và dự án">PMO và dự án</button><button type="button" aria-pressed="false" data-r="Tài chính, đấu thầu">Tài chính, đấu thầu</button><button type="button" aria-pressed="false" data-r="Hành chính, nhân sự">Hành chính, nhân sự</button></div>
+      <div class="m3-cards">
+        <article class="m3-card" data-role="Ban điều hành">
+          <p class="m3-meta"><strong>Copilot Chat</strong> Ban điều hành</p>
+          <h3>Điểm tình hình nhiều dự án</h3>
+          <p class="m3-when">Đầu tuần, trước giao ban</p>
+          <p class="m3-prompt">Từ email, chat Teams và tài liệu trong 7 ngày qua liên quan đến các dự án [A], [B], [C], lập bảng gồm: dự án, việc đã xong, việc đang chậm, quyết định đang chờ tôi. Dưới bảng, nêu 3 việc tôi cần xử lý trước trong tuần này. Ghi nguồn cho từng nhận định.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Copilot Chat</strong> PMO và dự án</p>
+          <h3>Tìm lại một quyết định cũ</h3>
+          <p class="m3-when">Khi cần biết ai đã chốt điều gì</p>
+          <p class="m3-prompt">Tìm trong email, cuộc họp và tệp của tôi quyết định về [nội dung] của dự án [tên]. Cho biết: ai quyết định, ngày nào, nội dung chính xác và liên kết tới nguồn. Nếu có nhiều thông tin trái nhau, liệt kê từng bản theo thời gian.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Teams</strong> PMO và dự án</p>
+          <h3>Biên bản họp giao ban công trường</h3>
+          <p class="m3-when">Ngay sau cuộc họp có bật ghi lời thoại</p>
+          <p class="m3-prompt">Từ nội dung cuộc họp này, lập biên bản gồm: thành phần, các vấn đề đã bàn, quyết định đã chốt, và bảng việc cần làm (việc, người phụ trách, hạn). Việc nào chưa có người nhận hoặc chưa có hạn thì ghi rõ &#x27;chưa chốt&#x27;.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Ban điều hành">
+          <p class="m3-meta"><strong>Teams</strong> Ban điều hành</p>
+          <h3>Bắt kịp khi vào họp trễ</h3>
+          <p class="m3-when">Vào sau giờ bắt đầu</p>
+          <p class="m3-prompt">Tóm tắt những gì đã bàn từ đầu cuộc họp đến giờ trong 5 gạch đầu dòng. Nêu riêng những điểm các bên còn chưa thống nhất và câu hỏi nào đang chờ tôi trả lời.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Outlook</strong> PMO và dự án</p>
+          <h3>Nhắc nhà thầu nộp hồ sơ</h3>
+          <p class="m3-when">Hồ sơ thanh toán hoặc nghiệm thu bị chậm</p>
+          <p class="m3-prompt">Soạn email gửi [nhà thầu] nhắc nộp [hồ sơ nghiệm thu/thanh toán] của hạng mục [tên], hạn cũ là [ngày]. Nêu ảnh hưởng đến tiến độ, danh sách hồ sơ còn thiếu và đề nghị xác nhận ngày nộp mới. Lịch sự, dứt khoát, dưới 150 từ.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Hành chính, nhân sự">
+          <p class="m3-meta"><strong>Outlook</strong> Hành chính, nhân sự</p>
+          <h3>Rút việc từ chuỗi email dài</h3>
+          <p class="m3-when">Chuỗi email có nhiều người trả lời</p>
+          <p class="m3-prompt">Đọc cả chuỗi email này và lập bảng: yêu cầu, người yêu cầu, người cần xử lý, hạn. Sau đó soạn một thư trả lời ngắn xác nhận các việc bên tôi sẽ làm.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Tài chính, đấu thầu">
+          <p class="m3-meta"><strong>Excel</strong> Tài chính, đấu thầu</p>
+          <h3>So sánh báo giá nhà cung cấp</h3>
+          <p class="m3-when">Có từ hai báo giá trở lên trong cùng một tệp</p>
+          <p class="m3-prompt">So sánh các báo giá trong bảng này theo từng hạng mục. Thêm cột chênh lệch so với giá thấp nhất, tô màu các ô chênh trên 10% và lập bảng tổng theo nhà cung cấp. Liệt kê hạng mục nào có nhà cung cấp bỏ trống giá.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Excel</strong> PMO và dự án</p>
+          <h3>Phát hiện hạng mục chậm tiến độ</h3>
+          <p class="m3-when">Cập nhật tiến độ hằng tuần</p>
+          <p class="m3-prompt">Từ bảng tiến độ này, tính chênh lệch giữa % kế hoạch và % thực tế của từng hạng mục. Sắp xếp từ chậm nhất, vẽ biểu đồ 10 hạng mục chậm nhất và nhận xét ngắn nhóm công việc nào đang chậm nhiều.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Tài chính, đấu thầu">
+          <p class="m3-meta"><strong>Excel</strong> Tài chính, đấu thầu</p>
+          <h3>Theo dõi dòng tiền dự án</h3>
+          <p class="m3-when">Trước kỳ báo cáo tháng</p>
+          <p class="m3-prompt">Từ dữ liệu thu chi trong bảng này, lập PivotTable theo tháng và theo dự án, thêm cột lũy kế và biểu đồ đường. Chỉ ra tháng nào chi vượt thu và khoản chi lớn nhất của tháng đó.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Word</strong> PMO và dự án</p>
+          <h3>Khung thuyết minh giải pháp BIM</h3>
+          <p class="m3-when">Bắt đầu soạn hồ sơ đề xuất</p>
+          <p class="m3-prompt">Soạn khung thuyết minh giải pháp BIM và môi trường dữ liệu chung (CDE) cho dự án [tên, loại công trình, quy mô]. Gồm: mục tiêu, phạm vi, vai trò các bên, quy trình trao đổi thông tin, sản phẩm bàn giao. Chỗ nào thiếu dữ liệu thì để [cần bổ sung], không tự điền số.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Hành chính, nhân sự">
+          <p class="m3-meta"><strong>Word</strong> Hành chính, nhân sự</p>
+          <h3>Chuẩn hóa một quy trình nội bộ</h3>
+          <p class="m3-when">Quy trình đang nằm rải rác ở nhiều ghi chú</p>
+          <p class="m3-prompt">Từ ghi chú dưới đây, soạn quy trình [tên quy trình] gồm: mục đích, phạm vi, các bước kèm người phụ trách, biểu mẫu sử dụng và danh sách kiểm tra cuối. Câu ngắn, dễ áp dụng. Ghi chú: [dán nội dung].</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Ban điều hành">
+          <p class="m3-meta"><strong>PowerPoint</strong> Ban điều hành</p>
+          <h3>Báo cáo dự án cho chủ đầu tư</h3>
+          <p class="m3-when">Có sẵn báo cáo tháng bằng Word</p>
+          <p class="m3-prompt">Tạo bài trình bày 8 slide từ tệp /[báo cáo tháng] cho chủ đầu tư: tiến độ, chất lượng, chi phí, an toàn, vướng mắc, đề nghị hỗ trợ và kế hoạch tháng tới. Mỗi slide một ý chính ở tiêu đề. Chỉ dùng số liệu có trong tệp.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Hành chính, nhân sự">
+          <p class="m3-meta"><strong>PowerPoint</strong> Hành chính, nhân sự</p>
+          <h3>Slide hội nhập nhân sự mới</h3>
+          <p class="m3-when">Chuẩn bị ngày đầu của nhân viên mới</p>
+          <p class="m3-prompt">Tạo 6 slide giới thiệu cho nhân viên mới bộ phận [tên] từ tệp /[sổ tay nhân viên]: công ty làm gì, sơ đồ tổ chức, quy định cần nhớ, công cụ làm việc, người hỗ trợ và việc cần làm trong tuần đầu.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="PMO và dự án">
+          <p class="m3-meta"><strong>Planner</strong> PMO và dự án</p>
+          <h3>Dựng kế hoạch khởi động dự án</h3>
+          <p class="m3-when">Dự án mới được giao</p>
+          <p class="m3-prompt">Tạo kế hoạch khởi động dự án [tên] trong 30 ngày, chia nhóm: pháp lý, nhân sự, thiết kế, đấu thầu, công trường. Mỗi nhóm 3 đến 5 việc, có mốc hoàn thành và mức ưu tiên.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Ban điều hành">
+          <p class="m3-meta"><strong>Researcher</strong> Ban điều hành</p>
+          <h3>Nghiên cứu một chủ đề chiến lược</h3>
+          <p class="m3-when">Cần báo cáo có dẫn nguồn, không gấp</p>
+          <p class="m3-prompt">Nghiên cứu tình hình áp dụng [BIM/đô thị thông minh/công trình xanh] tại Việt Nam trong 2 năm gần đây: quy định liên quan, dự án tiêu biểu, rào cản và cơ hội cho đơn vị tư vấn. Ưu tiên nguồn cơ quan nhà nước, dẫn nguồn từng ý và nêu điểm nào còn chưa chắc chắn.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+        <article class="m3-card" data-role="Tài chính, đấu thầu">
+          <p class="m3-meta"><strong>Analyst</strong> Tài chính, đấu thầu</p>
+          <h3>Tìm nguyên nhân vượt chi phí</h3>
+          <p class="m3-when">Có dữ liệu chi phí nhiều tháng</p>
+          <p class="m3-prompt">Phân tích tệp chi phí đính kèm: nhóm chi phí nào vượt dự toán nhiều nhất, vượt từ thời điểm nào và có liên quan đến hạng mục hay nhà thầu nào. Trình bày bằng bảng và biểu đồ, giải thích cách tính.</p>
+          <button type="button" class="m3-copy">Sao chép prompt</button>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="an-toan" class="m3-alt"><div class="container m3-two">
+      <div><h2>Dùng an toàn</h2><ul class="m3-list">
+        <li>Đăng nhập bằng tài khoản công việc, không dùng tài khoản cá nhân cho dữ liệu công ty.</li>
+        <li>Kiểm tra lại số liệu, tên riêng, ngày tháng và nguồn trước khi gửi đi.</li>
+        <li>Nội dung pháp lý, hợp đồng và an toàn lao động phải do người có chuyên môn duyệt.</li>
+        <li>Copilot thấy những tệp mà bạn có quyền xem. Hãy rà soát quyền chia sẻ thư mục trước khi triển khai.</li>
+        <li>Một số tính năng cần giấy phép Microsoft 365 Copilot hoặc do bộ phận CNTT bật. Nếu không thấy tính năng, hãy hỏi quản trị viên.</li>
+      </ul></div>
+      <div><h2>Học thêm từ Microsoft</h2><ul class="m3-list"><li><a href="https://learn.microsoft.com/en-us/training/paths/empower-workforce-copilot-use-cases/" target="_blank" rel="noopener">Lộ trình: Copilot theo tình huống công việc</a></li><li><a href="https://learn.microsoft.com/en-us/training/paths/craft-effective-prompts-copilot-microsoft-365/" target="_blank" rel="noopener">Lộ trình: Viết prompt hiệu quả</a></li><li><a href="https://adoption.microsoft.com/en-us/copilot/" target="_blank" rel="noopener">Trung tâm triển khai Copilot</a></li><li><a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy" target="_blank" rel="noopener">Bảo mật và quyền riêng tư của Copilot</a></li></ul>
+        <p class="m3-src">Tham khảo khi biên soạn: Thư viện Use Case Microsoft 365 Copilot (Noventiq, 2026) và tài liệu của Microsoft. Microsoft 365 và Copilot là nhãn hiệu của Microsoft.</p></div>
+    </div></section>
+
+    <section><div class="container"><div class="m3-cta">
+      <h2>Cần đào tạo cho đơn vị của bạn?</h2>
+      <p>Liên hệ Lạc Hồng Digital để trao đổi về nhu cầu và nội dung phù hợp.</p>
+      <a href="tel:0909860118" class="btn-primary-gradient" style="background:var(--gold-gradient);color:#18181b !important">0909.860.118 - Mr. William</a>
+      <a href="tel:0967326847" class="btn-primary-gradient" style="background:var(--gold-gradient);color:#18181b !important">0967.326.847 - Ms. Hồng</a>
+    </div></div></section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/images/logo-lachong-horizontal.png" alt="Logo Lạc Hồng: Hội tụ tinh hoa, kiến tạo kỷ nguyên số" class="footer-brand-img" width="936" height="291">
+          <h4>VIỆN NGHIÊN CỨU CHIẾN LƯỢC VÀ PHÁT TRIỂN LẠC HỒNG</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span><strong>Trụ sở chính:</strong> 566 Quốc Lộ 13, khu phố 19, phường Hiệp Bình, TP. Hồ Chí Minh</span>
+            </li>
+            <li class="footer-branch-item">
+              <i class="fas fa-code-branch"></i>
+              <span><strong>Văn phòng &amp; Chi nhánh:</strong>
+                <span class="branch-line">• <strong>Phú Quốc:</strong> Số 16 Nguyễn Chí Thanh, KP 12 Dương Đông, Đặc khu Phú Quốc, Tỉnh An Giang</span>
+                <span class="branch-line">• <strong>Tân Đông Hiệp:</strong> Số 5 đường D7, KDC Phát triển đô thị Tân Bình, KP Tân Phước, P. Tân Đông Hiệp, TP.HCM</span>
+                <span class="branch-line">• <strong>Thủ Đức:</strong> Số 190 Võ Văn Ngân, Phường Thủ Đức, TP. Hồ Chí Minh</span>
+              </span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <span>
+                <span class="tel-line"><strong>Tư vấn dự án &amp; hợp tác:</strong> <a href="tel:0909860118" class="tel-link">0909.860.118</a> (Mr. William)</span>
+                <span class="tel-line"><strong>Hỗ trợ kỹ thuật &amp; kinh doanh:</strong> <a href="tel:0967326847" class="tel-link">0967.326.847</a> (Ms. Hồng)</span>
+              </span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span><strong>Email:</strong> contact@lachongdigital.vn</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Lĩnh Vực Hoạt Động</h4>
+          <ul class="footer-links">
+            <li><a href="linh-vuc.html#nghien-cuu-chien-luoc"><i class="fas fa-angle-right"></i> Nghiên cứu chiến lược
+                &amp; ESG</a></li>
+            <li><a href="linh-vuc.html#pmo-tich-hop-so"><i class="fas fa-angle-right"></i> Quản trị dự án Agile PMO</a>
+            </li>
+            <li><a href="linh-vuc.html#bim-cde"><i class="fas fa-angle-right"></i> Tư vấn thiết kế BIM - CDE</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Liên Kết Nhanh</h4>
+          <ul class="footer-links">
+            <li><a href="gioi-thieu.html"><i class="fas fa-angle-right"></i> Giới thiệu Viện</a></li>
+            <li><a href="du-an.html"><i class="fas fa-angle-right"></i> Dự án tiêu biểu</a></li>
+            <li><a href="lien-he.html"><i class="fas fa-angle-right"></i> Liên hệ hợp tác</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4 class="footer-heading">Bản Quyền &amp; Tên Miền</h4>
+          <p>lachongdigital.vn - Cổng thông tin Viện Nghiên Cứu Chiến Lược Và Phát Triển Lạc Hồng.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 VIỆN NGHIÊN CỨU CHIẾN LƯỢC VÀ PHÁT TRIỂN LẠC HỒNG. All rights reserved.</div>
+        <div style="text-align: center; padding-top: 6px; font-size: 11px;">
+          <a href="#admin" class="lh-admin-trigger-link" title="Đăng nhập Quản trị viên (Ctrl + Shift + E)"><i class="fas fa-lock"></i> Quản trị</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/translations.js?v=20261228_01"></script>
+  <script src="js/main.js?v=20261116_01"></script>
+  <script src="js/admin-editor.js?v=20261116_01"></script>
+  <script>
+  {
+    const cards = document.querySelectorAll('.m3-card'), tabs = document.querySelectorAll('.m3-tabs button');
+    tabs.forEach(b => b.addEventListener('click', () => {
+      tabs.forEach(x => x.setAttribute('aria-pressed', x === b));
+      cards.forEach(c => { c.hidden = !!b.dataset.r && c.dataset.role !== b.dataset.r; });
+    }));
+    document.querySelectorAll('.m3-copy').forEach(b => b.addEventListener('click', async () => {
+      const p = b.previousElementSibling;
+      try { await navigator.clipboard.writeText(p.textContent); b.textContent = 'Đã sao chép'; }
+      catch (err) { getSelection().selectAllChildren(p); b.textContent = 'Đã chọn, nhấn Ctrl+C'; }
+      setTimeout(() => { b.textContent = 'Sao chép prompt'; }, 2000);
+    }));
+    document.querySelectorAll('.m3-week input').forEach(i => {
+      try { i.checked = localStorage.getItem(i.id) === '1'; } catch (err) {}
+      i.addEventListener('change', () => { try { localStorage.setItem(i.id, i.checked ? '1' : '0'); } catch (err) {} });
+    });
+  }
+  </script>
+</body>
+
+</html>

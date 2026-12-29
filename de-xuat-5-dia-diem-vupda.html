@@ -17,10 +17,10 @@ p{margin:0 0 12px}a{color:inherit}img{display:block;max-width:100%}button{font:i
 <style>
 header{background:var(--deep);color:#fff;padding:24px 0 0}.home{display:inline-block;margin-bottom:24px}.home img{width:190px;height:auto}header .in>p{max-width:64ch}.k{color:#f3cf8d;font-weight:600}
 h1{font-size:clamp(30px,4.8vw,50px);margin:6px 0 16px;max-width:20ch}
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:28px}.strip a{position:relative;text-decoration:none;color:#fff;overflow:hidden}
+.strip{display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:3px;margin-top:28px}.strip a{position:relative;text-decoration:none;color:#fff;overflow:hidden}
 .strip img{width:100%;height:clamp(220px,30vw,400px);object-fit:cover;transition:transform .4s}.strip a:hover img{transform:scale(1.04)}
-.strip span{position:absolute;inset:auto 0 0;padding:60px 12px 12px;background:linear-gradient(transparent,rgb(5 25 32/.9));font-weight:700;line-height:1.25}.strip small{display:block;font-weight:400;font-size:14px;margin-top:3px}
-@media(max-width:760px){.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.strip a{flex:0 0 62%;scroll-snap-align:start}.strip img{height:270px}}
+.strip iframe{position:absolute;inset:0 0 auto;width:100%;height:clamp(220px,30vw,400px);border:0;opacity:0;transition:opacity .6s;pointer-events:none}.strip iframe.on{opacity:1}.strip span{display:block;padding:12px;background:#08262f;height:100%;font-weight:700;line-height:1.25}.strip small{display:block;font-weight:400;font-size:14px;margin-top:3px}
+@media(max-width:760px){.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.strip a{flex:0 0 62%;scroll-snap-align:start}.strip a:first-child{flex-basis:88%}.strip img,.strip iframe{height:270px}}
 </style>
 <header><div class="in"><a class="home" href="/"><img src="assets/images/logo-lachong-horizontal.png" alt="Lạc Hồng, về trang chủ" width="936" height="291"></a><p class="k">Kính trình Chủ tịch Hội VUPDA</p><h1>Đề xuất 5 địa điểm làm Văn phòng Hội miền Nam</h1>
 <p>Cả 5 điểm là nhà, đất công sản tại TP.HCM, hồ sơ ghi đang để trống. Kính đề nghị Chủ tịch xem từng điểm và chọn nơi nộp hồ sơ thuê. Số liệu cập nhật ngày 30/12/2026.</p></div>
@@ -95,7 +95,8 @@ const D=[
  t:['Báo cáo khảo sát tháng 11/2026 đánh giá <b>không đạt</b>: công trình xuống cấp trầm trọng, không có chỗ để ô tô.','Báo cáo đó ghi đất 459,2 m², khác với 495,2 m² ở đề xuất này. Cần đối chiếu lại hồ sơ.'],x:'Xác minh hồ sơ pháp lý, tiến độ thẩm định giá và hình thức thuê tại Trung tâm Quản lý nhà và Giám định xây dựng.',
  p:['Mặt trước nhà','Bên trong sân, ngày 27/11','Cửa vào tầng trệt','Sân trước','Đường Hồng Hà']}];
 const v=x=>x.toLocaleString('vi-VN',{minimumFractionDigits:1}),li=a=>'<ul>'+a.map(s=>`<li>${s}</li>`).join('')+'</ul>',map=x=>'https://www.google.com/maps/search/?api=1&amp;query='+encodeURIComponent(x.m);
-$('strip').innerHTML=D.map(x=>`<a href="#d-${x.id}"><img src="assets/images/vupda/${x.id}-0.jpg" alt="Mặt trước ${x.a}"><span>${x.a}<small>${v(x.d)} m² đất</small></span></a>`).join('');
+$('strip').innerHTML=D.map(x=>`<a href="#d-${x.id}"><img src="assets/images/vupda/${x.id}-0.jpg" alt="Mặt trước ${x.a}">${x.e?`<iframe src="${x.e}" title="Toàn cảnh ${x.a}" tabindex="-1" referrerpolicy="no-referrer-when-downgrade"></iframe>`:""}<span>${x.a}<small>${v(x.d)} m² đất</small></span></a>`).join('');
+{const f=document.querySelector('.strip iframe');f.addEventListener('load',()=>setTimeout(()=>f.classList.add('on'),4000))}
 $('bars').innerHTML=D.map(x=>`<div class="row"><a href="#d-${x.id}">${x.a}</a><div><div class="b"><i style="width:${x.d/660*78}%"></i>${v(x.d)}</div><div class="b"><i style="width:${x.f/660*78}%"></i>${v(x.f)}</div></div></div>`).join('');
 $('sites').innerHTML=D.map(x=>`<section class="site" id="d-${x.id}"><div class="in"><div class="hd"><div><h2>${x.a}</h2><p>${x.k}</p></div><a href="${map(x)}" target="_blank" rel="noopener">Xem trên Google Maps</a></div>
 ${x.e?`<figure class="pano"><iframe src="${x.e}" title="Toàn cảnh ${x.a}" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><figcaption>${x.ec}</figcaption></figure>`:""}<div class="gal" tabindex="0" aria-label="Ảnh khảo sát ${x.a}">${x.p.map((c,i)=>`<button type="button" data-s="${x.id}" data-i="${i}"><img src="assets/images/vupda/${x.id}-${i+1}.jpg" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('')}</div>

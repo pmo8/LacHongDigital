@@ -36,7 +36,7 @@ h1{font-size:clamp(30px,4.8vw,50px);margin:6px 0 16px;max-width:20ch}
 <section class="top in"><h2>Hai điểm đã có đường nộp hồ sơ, ba điểm còn chờ</h2>
 <div class="two"><div><ol>
 <li><b>Đã có phương thức thuê:</b> 171 Phan Đăng Lưu và 221C Trần Huy Liệu. Cả hai được cho thuê theo hình thức chào giá cạnh tranh, tối đa 10 năm.</li>
-<li><b>Nhóm ưu tiên của tổ khảo sát:</b> 171 Phan Đăng Lưu, vì đất rộng 330 m², mặt tiền lớn và có khả năng bố trí chỗ đậu ô tô.</li>
+<li><b>Nhóm ưu tiên của tổ khảo sát:</b> 171 Phan Đăng Lưu, vì đất rộng 330 m², mặt tiền lớn và có gara, khả năng để được 2–3 ô tô.</li>
 <li><b>Lớn nhất:</b> 2E Nguyễn Thành Ý với 660 m² đất, nhưng Thành phố chưa có phương án khai thác.</li>
 <li><b>Còn chờ:</b> 89 Nguyễn Văn Thủ chờ quyết định giao khai thác; 218 Hồng Hà đang thẩm định giá thuê.</li><li><b>Nhóm cơ sở xuống cấp:</b> 218 Hồng Hà và 221C Trần Huy Liệu. Cả hai nhà đều xuống cấp trầm trọng và không có chỗ để ô tô bên trong. 218 Hồng Hà nằm trên đường lớn, ô tô có thể đậu ngoài đường; 221C Trần Huy Liệu có đường vào nhỏ.</li></ol></div>
 <div><p class="key"><b>■ Đất</b> &nbsp; <b>■ Sàn</b> &nbsp; (m²)</p><div class="bars" id="bars"></div><p class="sum">Tổng 5 điểm: 1.827,0 m² đất và 1.435,1 m² sàn. Trung bình mỗi điểm 365,4 m² đất, 287,0 m² sàn.</p></div></div></section>
@@ -71,9 +71,9 @@ const $=i=>document.getElementById(i),O=['Chờ Chủ tịch quyết định','C
 const D=[
 {id:'171',e:'https://www.google.com/maps/embed?pb=!4v1798584684000!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGFsNjZHbEFF!2m2!1d10.8004867!2d106.6816887!3f152!4f4!5f0.7820865974627469',ec:'Toàn cảnh từ bên kia đường, ảnh Google Maps tháng 3/2019. Nhà 171 ở giữa, có hàng rào trắng; các cửa hàng kế bên nay đã thay đổi. Kéo ảnh để xoay.',a:'171 Phan Đăng Lưu',k:'Phường Cầu Kiệu (Quận Phú Nhuận cũ)',d:330,f:190,m:'10.8003603,106.6818293',
  q:'Trung tâm Quản lý nhà và Giám định xây dựng',l:'Đã có quyết định giao quản lý, khai thác (9/2026). Cho thuê chào giá cạnh tranh, tối đa 10 năm. Giá trị nhà còn lại 0 đồng.',
- u:['Mặt tiền lớn, đất rộng 330 m²','Có khả năng bố trí sân đậu ô tô'],n:['Nằm ngoài Quận 1 cũ, giáp Bình Thạnh và Quận 3','Giá trị nhà còn lại 0 đồng, cần kiểm tra và dự trù chi phí cải tạo'],
- t:['Ảnh ngày 26/12: nhà đóng cửa, sân trước lát gạch, có cổng phụ bên hông.','Hàng rào gỉ; đồ bán hàng phủ bạt đang chắn trước cổng.','Chưa đánh giá kết cấu bên trong và chưa đo chỗ đậu xe.'],x:'Liên hệ Trung tâm Quản lý nhà và Giám định xây dựng về lịch chào giá cạnh tranh.',
- p:['Mặt trước nhà','Biển số nhà 171','Sân trước và cửa cuốn','Lối cổng phụ bên hông','Đường Phan Đăng Lưu trước nhà']},
+ u:['Mặt tiền lớn, đất rộng 330 m²','Có gara và sân liền nhau, khả năng để được 2–3 ô tô'],n:['Nằm ngoài Quận 1 cũ, giáp Bình Thạnh và Quận 3','Giá trị nhà còn lại 0 đồng, cần kiểm tra và dự trù chi phí cải tạo'],
+ t:['Ảnh ngày 26/12: nhà đóng cửa, sân trước lát gạch, có thêm cổng riêng bên hông.','Hàng rào gỉ; đồ bán hàng phủ bạt đang chắn trước cổng.','Chỗ đậu xe: có gara bên cạnh, cổng riêng và liền với sân, khả năng để được 2–3 ô tô.','Chưa đánh giá kết cấu bên trong.'],x:'Liên hệ Trung tâm Quản lý nhà và Giám định xây dựng về lịch chào giá cạnh tranh.',
+ p:['Mặt trước nhà','Biển số nhà 171','Sân trước và cửa cuốn','Cổng riêng vào gara bên hông','Đường Phan Đăng Lưu trước nhà']},
 {id:'2e',e:'https://www.google.com/maps/embed?pb=!4v1798584684000!6m8!1m7!1sFIFP9PMbMnf5Xz0j6xa8SA!2m2!1d10.789637!2d106.6977412!3f310!4f12!5f0.4',ec:'Mặt tiền trên Google Maps, tháng 3/2026. Kéo ảnh để xoay.',a:'2E Nguyễn Thành Ý',k:'Số cũ 95 Nguyễn Thành Ý, Phường Tân Định (Quận 1 cũ)',d:660,f:447,m:'10.7897737,106.6976434',
  q:'UBND phường Tân Định',l:'Chưa ghi phương án khai thác riêng.',
  u:['Trung tâm Quận 1 cũ','Quỹ đất rộng nhất: 660 m²; sàn 447 m² đáp ứng tốt trụ sở Hội'],n:['Thành phố chưa có phương án khai thác hoặc cho thuê cụ thể'],

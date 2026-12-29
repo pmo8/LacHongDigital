@@ -43,7 +43,7 @@ h1{font-size:clamp(30px,4.8vw,50px);margin:6px 0 16px;max-width:20ch}
 <style>
 .site{padding:44px 0;border-top:1px solid var(--line);scroll-margin-top:0}.site:nth-of-type(odd){background:var(--soft)}
 .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:18px}.hd p{margin:6px 0 0}.hd a{display:inline-flex;align-items:center;min-height:44px}
-.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.gal button{flex:none;border:0;padding:0;background:none;scroll-snap-align:start;text-align:left;width:min-content}.gal img{height:clamp(240px,34vw,380px);width:auto;max-width:none}.gal span{display:block;font-size:14px;line-height:1.4;padding:6px 4px 0 0}
+.pano{margin:0 0 14px}.pano iframe{display:block;width:100%;height:clamp(300px,44vw,540px);border:0;background:var(--line)}.pano figcaption{font-size:14px;line-height:1.45;padding-top:6px}.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.gal button{flex:none;border:0;padding:0;background:none;scroll-snap-align:start;text-align:left;width:min-content}.gal img{height:clamp(240px,34vw,380px);width:auto;max-width:none}.gal span{display:block;font-size:14px;line-height:1.4;padding:6px 4px 0 0}
 .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:24px}.g h3{margin-bottom:8px}.g ul{margin:0;padding-left:18px}.g li{margin-bottom:6px}
 dl{margin:0;display:grid;gap:10px}dt{font-size:14px}dd{margin:0;font-weight:600;line-height:1.45}.big dd{font-size:26px;font-weight:800;line-height:1.2}.big{grid-template-columns:1fr 1fr;margin-bottom:14px}
 .warn h3{color:var(--hot)}
@@ -69,7 +69,7 @@ dialog{border:0;padding:0;background:#061419;color:#fff;max-width:96vw;max-heigh
 <script>{
 const $=i=>document.getElementById(i),O=['Chờ Chủ tịch quyết định','Chọn nộp hồ sơ','Đưa vào dự phòng','Tạm chưa chọn'];
 const D=[
-{id:'171',a:'171 Phan Đăng Lưu',k:'Phường Cầu Kiệu (Quận Phú Nhuận cũ)',d:330,f:190,m:'10.8003603,106.6818293',
+{id:'171',e:'https://www.google.com/maps/embed?pb=!4v1798584684000!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGFsNjZHbEFF!2m2!1d10.8004867!2d106.6816887!3f152!4f4!5f0.7820865974627469',ec:'Toàn cảnh từ bên kia đường, ảnh Google Maps tháng 3/2019. Nhà 171 ở giữa, có hàng rào trắng; các cửa hàng kế bên nay đã thay đổi. Kéo ảnh để xoay.',a:'171 Phan Đăng Lưu',k:'Phường Cầu Kiệu (Quận Phú Nhuận cũ)',d:330,f:190,m:'10.8003603,106.6818293',
  q:'Trung tâm Quản lý nhà và Giám định xây dựng',l:'Đã có quyết định giao quản lý, khai thác (9/2026). Cho thuê chào giá cạnh tranh, tối đa 10 năm. Giá trị nhà còn lại 0 đồng.',
  u:['Mặt tiền lớn, đất rộng 330 m²','Có khả năng bố trí sân đậu ô tô'],n:['Nằm ngoài Quận 1 cũ, giáp Bình Thạnh và Quận 3','Giá trị nhà còn lại 0 đồng, cần kiểm tra và dự trù chi phí cải tạo'],
  t:['Ảnh ngày 26/12: nhà đóng cửa, sân trước lát gạch, có cổng phụ bên hông.','Hàng rào gỉ; đồ bán hàng phủ bạt đang chắn trước cổng.','Chưa đánh giá kết cấu bên trong và chưa đo chỗ đậu xe.'],x:'Liên hệ Trung tâm Quản lý nhà và Giám định xây dựng về lịch chào giá cạnh tranh.',
@@ -98,7 +98,7 @@ const v=x=>x.toLocaleString('vi-VN',{minimumFractionDigits:1}),li=a=>'<ul>'+a.ma
 $('strip').innerHTML=D.map(x=>`<a href="#d-${x.id}"><img src="assets/images/vupda/${x.id}-0.jpg" alt="Mặt trước ${x.a}"><span>${x.a}<small>${v(x.d)} m² đất</small></span></a>`).join('');
 $('bars').innerHTML=D.map(x=>`<div class="row"><a href="#d-${x.id}">${x.a}</a><div><div class="b"><i style="width:${x.d/660*78}%"></i>${v(x.d)}</div><div class="b"><i style="width:${x.f/660*78}%"></i>${v(x.f)}</div></div></div>`).join('');
 $('sites').innerHTML=D.map(x=>`<section class="site" id="d-${x.id}"><div class="in"><div class="hd"><div><h2>${x.a}</h2><p>${x.k}</p></div><a href="${map(x)}" target="_blank" rel="noopener">Xem trên Google Maps</a></div>
-<div class="gal" tabindex="0" aria-label="Ảnh khảo sát ${x.a}">${x.p.map((c,i)=>`<button type="button" data-s="${x.id}" data-i="${i}"><img src="assets/images/vupda/${x.id}-${i+1}.jpg" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('')}</div>
+${x.e?`<figure class="pano"><iframe src="${x.e}" title="Toàn cảnh ${x.a}" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><figcaption>${x.ec}</figcaption></figure>`:""}<div class="gal" tabindex="0" aria-label="Ảnh khảo sát ${x.a}">${x.p.map((c,i)=>`<button type="button" data-s="${x.id}" data-i="${i}"><img src="assets/images/vupda/${x.id}-${i+1}.jpg" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('')}</div>
 <div class="g"><div><dl class="big"><div><dt>Đất</dt><dd>${v(x.d)} m²</dd></div><div><dt>Sàn</dt><dd>${v(x.f)} m²</dd></div></dl><dl><div><dt>Đơn vị quản lý</dt><dd>${x.q}</dd></div><div><dt>Pháp lý và phương án khai thác</dt><dd>${x.l}</dd></div></dl></div>
 <div><h3>Ưu điểm</h3>${li(x.u)}<h3 style="margin-top:16px">Nhược điểm</h3>${li(x.n)}</div>
 <div class="warn"><h3>Thực địa cần lưu ý</h3>${li(x.t)}<h3 style="margin-top:16px;color:inherit">Bước tiếp theo</h3><p>${x.x}</p></div></div>
